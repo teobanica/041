@@ -1,0 +1,32 @@
+{
+  "title": "Partial Hadamards and the Lin-Hyra near-quadratic regime",
+  "description": "<p>We study the asymptotic number of rectangular real Hadamard matrices, extending Lin's near-quadratic counting theorem, released in the Hyra repository. For matrices with M rows and width N divisible by 4, we extend his formula to N &ge; C<sub>*</sub>M<sup>2</sup> log log log N, for a sufficiently large absolute constant C<sub>*</sub>, and obtain the next logarithmic correction &minus;M(M&minus;1)(M&minus;2)(M&minus;3)/(48N<sup>2</sup>), with remainder O(M<sup>11/2</sup>/N<sup>3</sup>). The main new estimate bounds the largest probability of any prescribed row Gram matrix. Its proof combines 2 applications of H&ouml;lder's inequality, a scalar concentration estimate and an induction on the height. A column split then controls exceptional orthogonal matrices while retaining the counting normalization. The argument uses Lin's local Fourier expansion and good-matrix construction. Blackthorn's sequential construction also gives lower bounds throughout the superquadratic range and a corrected subset count at sufficiently large fixed quadratic width; the matching full-count upper bound there remains open.</p><p>This record contains the paper, the Python programs used for checking the computations, and their saved outputs.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Codex"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "Hadamard matrix",
+    "partial Hadamard matrix",
+    "rectangular Butson matrix",
+    "asymptotic enumeration",
+    "near-quadratic regime",
+    "Gram matrix",
+    "concentration probability",
+    "Hölder inequality",
+    "Fourier analysis",
+    "sequential sampling"
+  ]
+}
+
