@@ -1,0 +1,136 @@
+[
+  {
+    "height": 3,
+    "width": 12,
+    "compositions": 455,
+    "distinct_grams": 455,
+    "maximum_numerator": 369600,
+    "zero_numerator": 369600,
+    "denominator": 16777216,
+    "maximum_at_zero": true,
+    "example_maximizer": [
+      0,
+      0,
+      0
+    ],
+    "normalized_log_bound": -0.009777304445224486
+  },
+  {
+    "height": 4,
+    "width": 4,
+    "compositions": 330,
+    "distinct_grams": 329,
+    "maximum_numerator": 48,
+    "zero_numerator": 48,
+    "denominator": 4096,
+    "maximum_at_zero": true,
+    "example_maximizer": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "normalized_log_bound": -0.017980129528236355
+  },
+  {
+    "height": 4,
+    "width": 8,
+    "compositions": 6435,
+    "distinct_grams": 6105,
+    "maximum_numerator": 45360,
+    "zero_numerator": 45360,
+    "denominator": 16777216,
+    "maximum_at_zero": true,
+    "example_maximizer": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "normalized_log_bound": 0.020323639375153302
+  },
+  {
+    "height": 4,
+    "width": 12,
+    "compositions": 50388,
+    "distinct_grams": 43953,
+    "maximum_numerator": 60614400,
+    "zero_numerator": 60614400,
+    "denominator": 68719476736,
+    "maximum_at_zero": true,
+    "example_maximizer": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "normalized_log_bound": 0.026341530986239703
+  },
+  {
+    "height": 4,
+    "width": 16,
+    "compositions": 245157,
+    "distinct_grams": 194769,
+    "maximum_numerator": 114144030000,
+    "zero_numerator": 114144030000,
+    "denominator": 281474976710656,
+    "maximum_at_zero": true,
+    "example_maximizer": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "normalized_log_bound": 0.031714275549420634
+  },
+  {
+    "height": 4,
+    "width": 20,
+    "compositions": 888030,
+    "distinct_grams": 642873,
+    "maximum_numerator": 249344297250048,
+    "zero_numerator": 249344297250048,
+    "denominator": 1152921504606846976,
+    "maximum_at_zero": true,
+    "example_maximizer": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "normalized_log_bound": 0.034263860266336876
+  },
+  {
+    "height": 5,
+    "width": 8,
+    "compositions": 490314,
+    "distinct_grams": 421905,
+    "maximum_numerator": 403200,
+    "zero_numerator": 403200,
+    "denominator": 4294967296,
+    "maximum_at_zero": true,
+    "example_maximizer": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "normalized_log_bound": 0.04494743704880903
+  }
+]
